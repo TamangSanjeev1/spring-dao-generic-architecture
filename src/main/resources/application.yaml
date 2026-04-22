@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: generic-architecture
+
+  datasource:
+    url: ${DB_URL}
+    driverClassName: com.microsoft.sqlserver.jdbc.SQLServerDriver
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.SQLServerDialect
+    show-sql: true
