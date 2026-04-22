@@ -18,6 +18,6 @@ public interface APIConstant {
 
     // Product
     String USER = API + "/user";
-    String FINDBYAGE = "/{age}";
+    String FINDBYAGE = "/findByAge/{age}";
 }
 
